@@ -1,0 +1,5 @@
+export const DEFAULT_WORKFLOW_LIMIT = 50;
+export const DEFAULT_EXECUTION_LIMIT = 20;
+export const EXECUTION_RESULT_MAX_LENGTH = 5000;
+export const EXECUTION_DATA_MAX_LENGTH = 8000;
+export const LIMIT_MAX = 250;
